@@ -1,0 +1,14 @@
+# default.yaml 的个性化补丁
+# 走 patch 机制,不修改 default.yaml 原文件 → 升级雾凇(git pull)不冲突
+patch:
+  # 候选词个数:一屏 8 个(减少翻页)
+  menu/page_size: 8
+
+  # 精简方案:只保留全拼 rime_ice
+  # 移除 7 个双拼 + 九宫格,Ctrl+` 切换菜单清爽
+  # 以后想加双拼,把对应 schema 取消注释即可
+  schema_list:
+    - schema: rime_ice
+    # - schema: t9                    # 九宫格(手机用,Mac 一般不需要)
+    # - schema: double_pinyin_flypy   # 小鹤双拼
+    # - schema: double_pinyin_mspy    # 微软双拼

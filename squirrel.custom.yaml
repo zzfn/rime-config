@@ -1,0 +1,10 @@
+# squirrel.yaml 的个性化补丁(候选窗外观)
+# 走 patch 机制,不修改 squirrel.yaml 原文件 → 升级不冲突
+patch:
+  # 深色配色(mojave_dark 自带横排 linear + PingFang 16pt)
+  style/color_scheme: mojave_dark
+  style/color_scheme_dark: mojave_dark
+
+  # 毛玻璃:开启磨砂,并把背景改成半透明(否则磨砂看不见)
+  style/translucency: true
+  "preset_color_schemes/mojave_dark/back_color": 0xCC252320  # 0xAA(透明度)BBGGRR,CC≈80% 不透明
